@@ -1,12 +1,13 @@
-let opcao;
-
-while (opcao != 3) {
-    // while vai executar o comando enquanto não for digitado o número 3
-    opcao = prompt("Menu:\n1-Inserir produto\n2-Listar produtos\n3-Sair");
-    if (opcao == 3) {
-        // if vai ser executado quando o número 3 for digitado pelo usuario
-        alert ("Sistema encerrado.")
-    }
+let numerosDigitados;
+let soma = 0;
+let quantidadeDeNumerosDigitados = 0;
+let media
+while (numerosDigitados != 0) {
+    //while serve para fazer com que o comando continue sendo executado enquanto o número for diferente de 0 (nesse caso)
+    numerosDigitados = Number(prompt("Digite um número"));
+    soma = soma + numerosDigitados;
+    quantidadeDeNumerosDigitados = quantidadeDeNumerosDigitados + 1;
+    media = soma / quantidadeDeNumerosDigitados;
 }
-//
-
+alert(`A soma dos números é ${soma} \na média dos números é ${media} \ne a quantidade de números digitados é ${quantidadeDeNumerosDigitados}`);
+// /n serve para quebra de linha
