@@ -1,0 +1,3 @@
+let opcao;
+let produto = "";
+
