@@ -9,3 +9,4 @@ for (let i = 1; i <= 10; i++) {
 }
 alert(mensagem);
 // alert -> mostra na tela uma mensagem
+//git
